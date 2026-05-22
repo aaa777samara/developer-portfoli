@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Иван Разработчик | Презентация</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>Привет, я <span>Анатолий</span></h1>
+      <p>Разработчик программного обеспечения технически сложных приложений и любовью к чистому коду</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- Секция о себе -->
+    <section class="section about">
+      <div class="container">
+        <h2>О себе</h2>
+        <div class="about-grid">
+          <div class="card">
+            <h3>🧰 Стек</h3>
+            <ul>
+              <li>JavaScript / TypeScript</li>
+              <li>React, Next.js</li>
+              <li>Node.js, Express</li>
+              <li>HTML5, CSS3, SCSS, </li>
+              
+            </ul>
+          </div>
+          <div class="card">
+            <h3>📅 Опыт</h3>
+            <p>3+ года коммерческой разработки. Участвовал в разработке программного обеспечения, руководил командой специалистов.</p>
+          </div>
+          <div class="card">
+            <h3>🎯 Направления</h3>
+            <p>Сложная архитектура приложений в различных областях - обучение, металлургия, медицина, технология, банки, оптимизация производительности, интеграция с API.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как я работаю -->
+    <section class="section work">
+      <div class="container">
+        <h2>Как я работаю</h2>
+        <div class="work-content">
+          <div class="card">
+            <h3>📌 Подход к задачам</h3>
+            <p>Со мной сотрудничает команда из 12 ИИ специалистов ИТ, сначала формируется ТЗ из требований заказчика, после анализа формируются окончательный согласованный вариант ТЗ, учитывающий ограничения программной реализации.</p>
+
+          </div>
+          <div class="card">
+            <h3>🤖 AI в работе</h3>
+            <p>Использую нейросети и GitHub: генерация кодов, документации, описаний и пояснений генерируются автоматически. Промпт-инженер с 2023 года, формирую запросы любой сложности и умею договариваться с нейросетями.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Кейсы -->
+    <section class="section cases">
+      <div class="container">
+        <h2>Кейсы / проекты</h2>
+        <div class="cases-grid">
+          <div class="card">
+            <h3>🤖 «ИИ Инженер-технолог по механической обработке»</h3>
+            <p>Интеграция OpenAI API, создан чат-интерфейс, ввод и распознавание чертеха, ПО 58 файлов </p>
+          </div>
+          <div class="card">
+            <h3>🤖 «Разработка платформы «Конструктор чат-ботов»</h3>
+            <p>Интеграция OpenAI API, создан чат-интерфейс, OpenAI, Telegram API, 130 файлов</p>
+          </div>
+          <div class="card">
+            <h3>🤖 Разработка платформы AI программист станков ЧПУ</h3>
+            <p>Интеграция OpenAI API, создал чат-интерфейс, базы данных, симуляция, тестирование .</p>
+          </div>
+          <div class="card">
+            <h3>🤖 Разработка мультиагентной платформы для кредитного скоринга</h3>
+            <p>Интеграция OpenAI API, создал чат-интерфейс, базы данных, обучение, безопасность, тестирование.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Форма обратной связи + AI -->
+    <section class="section contact">
+      <div class="container">
+        <h2>Связаться со мной</h2>
+        <div class="contact-wrapper">
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <label for="name">Имя *</label>
+              <input type="text" id="name" name="name" required>
+              <div class="error-message" data-for="name"></div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Телефон</label>
+              <input type="tel" id="phone" name="phone">
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required>
+              <div class="error-message" data-for="email"></div>
+            </div>
+            <div class="form-group">
+              <label for="message">Комментарий *</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+              <div class="error-message" data-for="message"></div>
+            </div>
+            <div class="form-actions">
+              <button type="button" id="aiAssistBtn" class="btn btn-secondary">✨ AI-помощник (улучшить текст)</button>
+              <button type="submit" id="submitBtn" class="btn btn-primary">Отправить сообщение</button>
+            </div>
+            <div id="formStatus" class="form-status"></div>
+          </form>
+          <div class="contact-info">
+            <h3>Контакты</h3>
+            <p>📧 <a href="mailto:muku-mak@mail.ru></a></p>
+            <p>💬 <a href="https://t.me/Adapt777" target="_blank">Telegram</a></p>
+            <p>🐙 <a href="https://github.com/aaa777samara" target="_blank">GitHub</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Анатолий и Ко Разработчик. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
